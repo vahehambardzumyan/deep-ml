@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:19:10.803Z",
+  "generated_at": "2026-12-11T00:43:48.011Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -11,6 +11,17 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-10T23:19:04.817Z",
       "last_pushed_at": "2026-12-10T23:19:04.817Z"
+    },
+    "math:7": {
+      "kind": "math",
+      "id": "7",
+      "title": "Vector Operations",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/7",
+      "path": "math/0007-vector-operations",
+      "first_solved_at": "2026-12-11T00:43:46.815Z",
+      "last_pushed_at": "2026-12-11T00:43:46.815Z"
     }
   }
 }
