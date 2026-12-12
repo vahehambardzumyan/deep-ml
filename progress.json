@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:18:13.507Z",
+  "generated_at": "2026-12-12T08:37:52.885Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -46,6 +46,19 @@
       "path": "problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product",
       "first_solved_at": "2026-12-11T21:13:10.894Z",
       "last_pushed_at": "2026-12-11T21:18:12.812Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:1270": {
+      "kind": "problem",
+      "id": "1270",
+      "title": "Tensor Puzzle: Outer Product via Broadcasting",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1270",
+      "path": "problems/1270-tensor-puzzle-outer-product-via-broadcasting",
+      "first_solved_at": "2026-12-12T08:37:52.227Z",
+      "last_pushed_at": "2026-12-12T08:37:52.227Z",
       "language": "python",
       "lines": 7
     }
