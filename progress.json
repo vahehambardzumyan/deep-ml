@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:06:24.289Z",
+  "generated_at": "2026-12-14T10:10:27.122Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -237,6 +237,19 @@
       "path": "problems/1283-tensor-puzzle-scatter-add-into-bins",
       "first_solved_at": "2026-12-14T10:06:23.464Z",
       "last_pushed_at": "2026-12-14T10:06:23.464Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:83": {
+      "kind": "problem",
+      "id": "83",
+      "title": "Dot Product Calculator",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/83",
+      "path": "problems/0083-dot-product-calculator",
+      "first_solved_at": "2026-12-14T10:10:26.434Z",
+      "last_pushed_at": "2026-12-14T10:10:26.434Z",
       "language": "python",
       "lines": 10
     }
