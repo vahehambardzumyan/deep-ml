@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:24:53.083Z",
+  "generated_at": "2026-12-18T16:27:43.636Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -430,6 +430,19 @@
       "path": "math/0018-descriptive-statistics",
       "first_solved_at": "2026-12-17T14:24:52.378Z",
       "last_pushed_at": "2026-12-17T14:24:52.378Z"
+    },
+    "problem:1101": {
+      "kind": "problem",
+      "id": "1101",
+      "title": "SELECT all rows",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1101",
+      "path": "problems/1101-select-all-rows",
+      "first_solved_at": "2026-12-18T16:27:42.939Z",
+      "last_pushed_at": "2026-12-18T16:27:42.939Z",
+      "language": "sql",
+      "lines": 3
     }
   }
 }
