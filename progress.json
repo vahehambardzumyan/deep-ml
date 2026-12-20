@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:38:26.497Z",
+  "generated_at": "2026-12-20T06:41:24.952Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -467,6 +467,19 @@
       "path": "math/0004-backpropagation-and-the-chain-rule",
       "first_solved_at": "2026-12-20T06:38:25.624Z",
       "last_pushed_at": "2026-12-20T06:38:25.624Z"
+    },
+    "problem:1103": {
+      "kind": "problem",
+      "id": "1103",
+      "title": "Filter rows with WHERE",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1103",
+      "path": "problems/1103-filter-rows-with-where",
+      "first_solved_at": "2026-12-20T06:41:24.316Z",
+      "last_pushed_at": "2026-12-20T06:41:24.316Z",
+      "language": "sql",
+      "lines": 5
     }
   }
 }
