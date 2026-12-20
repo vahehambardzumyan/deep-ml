@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:00:59.791Z",
+  "generated_at": "2026-12-20T07:01:32.064Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -555,7 +555,7 @@
       "url": "https://www.deep-ml.com/problems/2217",
       "path": "problems/2217-filter-rows-with-where-then-groups-with-having",
       "first_solved_at": "2026-12-20T07:00:59.148Z",
-      "last_pushed_at": "2026-12-20T07:00:59.148Z",
+      "last_pushed_at": "2026-12-20T07:01:31.465Z",
       "language": "sql",
       "lines": 13
     }

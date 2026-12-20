@@ -6,7 +6,7 @@ FROM orders
 WHERE status = 'completed'
 GROUP BY  customer_id
 HAVING  
-    COUNT(order_id) >= 2
-    AND SUM(amount) >= 100;
+    completed_orders >= 2
+    AND total_spent >= 100;
 
 
