@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**48** solved · 37 problems · 0 labs · 8 math · 3 intuition
+**49** solved · 38 problems · 0 labs · 8 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-12-20 | [solution](problems/1108-average-per-group) |
+| [Binary Classification with Logistic Regression](https://www.deep-ml.com/problems/104) | easy | 2026-12-28 | [solution](problems/0104-binary-classification-with-logistic-regression) |
 | [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-12-20 | [solution](problems/1107-count-rows-per-group) |
 | [Create and Inspect a Tensor](https://www.deep-ml.com/problems/1220) | easy | 2026-12-22 | [solution](problems/1220-create-and-inspect-a-tensor) |
 | [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-12-14 | [solution](problems/0116-derivative-of-a-polynomial) |
