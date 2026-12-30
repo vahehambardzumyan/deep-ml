@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**52** solved · 41 problems · 0 labs · 8 math · 3 intuition
+**53** solved · 42 problems · 0 labs · 8 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -31,6 +31,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Select Rows and Columns with Boolean Masks](https://www.deep-ml.com/problems/2320) | easy | 2026-12-30 | [solution](problems/2320-select-rows-and-columns-with-boolean-masks) |
 | [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-12-19 | [solution](problems/1102-select-specific-columns) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-16 | [solution](problems/0024-single-neuron) |
+| [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2026-12-30 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
 | [Sort results with ORDER BY](https://www.deep-ml.com/problems/1104) | easy | 2026-12-20 | [solution](problems/1104-sort-results-with-order-by) |
 | [Tensor Puzzle: Extract the Diagonal](https://www.deep-ml.com/problems/1271) | easy | 2026-12-12 | [solution](problems/1271-tensor-puzzle-extract-the-diagonal) |
 | [Tensor Puzzle: First-Order Difference](https://www.deep-ml.com/problems/1275) | easy | 2026-12-12 | [solution](problems/1275-tensor-puzzle-first-order-difference) |
