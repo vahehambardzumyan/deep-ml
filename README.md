@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**53** solved · 42 problems · 0 labs · 8 math · 3 intuition
+**54** solved · 43 problems · 0 labs · 8 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-12-16 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-14 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Remove duplicates with DISTINCT](https://www.deep-ml.com/problems/1105) | easy | 2026-12-20 | [solution](problems/1105-remove-duplicates-with-distinct) |
+| [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/1221) | easy | 2027-01-01 | [solution](problems/1221-reshape-and-transpose-a-tensor) |
 | [SELECT all rows](https://www.deep-ml.com/problems/1101) | easy | 2026-12-18 | [solution](problems/1101-select-all-rows) |
 | [Select Rows and Columns with Boolean Masks](https://www.deep-ml.com/problems/2320) | easy | 2026-12-30 | [solution](problems/2320-select-rows-and-columns-with-boolean-masks) |
 | [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-12-19 | [solution](problems/1102-select-specific-columns) |
